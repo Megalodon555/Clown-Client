@@ -1,6 +1,6 @@
 # Clown Client — Original Files
 
-This branch archives the original, untouched files downloaded directly from the [yougame.biz (thread #161681)](https://yougame.biz/threads/161681/) forum post, prior to reverse engineering and extracting the Java Forge payload (available on the [`main`](../tree/main) branch).
+This branch archives the original, untouched files downloaded directly from the [yougame.biz (thread #161681)](https://yougame.biz/threads/161681/) forum post, prior to reverse engineering and extracting the Java Forge payload (available on the [`main`](/tree/main) branch).
 
 ## Contents
 
